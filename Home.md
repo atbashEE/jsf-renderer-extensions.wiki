@@ -7,7 +7,7 @@ The project contains to main artefacts
 - Jerry, a Jsf renderer Interceptor
 - Valerie, Bean validation extensions
 
-The code of Jerry should be quite stable, and is already used in the [Octopus security framework](https://bitbucket.org/contribute-bitbucket/javaeesecurityfirst) starting from version 0.9.5 (soon to be released)
+The code of Jerry should be quite stable, and is already used in the [Octopus security framework](https://bitbucket.org/contribute-bitbucket/javaeesecurityfirst) starting from version 0.9.5 
 
 ## Users guides
 
